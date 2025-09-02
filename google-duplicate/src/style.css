@@ -1,0 +1,15 @@
+:root {
+  --color-button-bg: #f8f9fa; 
+  --color-button-text: #202124;
+  --color-button-border: #dadce0;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html, body, #app {
+  height: 100%;
+}
